@@ -1,7 +1,6 @@
 # Hospital-Inventory-Data-Cleaning-and-Validation-with-Python
 This project demonstrates a practical end-to-end data cleaning workflow using Python and Pandas to transform a raw hospital inventory dataset into a clean, structured, and analysis-ready dataset.
 The dataset contained 5,846 records and 7 columns, including medicine descriptions, basic units, beginning balances, quantities received and dispensed, losses and adjustments, and physical ending balances. During the cleaning process, several data quality issues were identified, including invalid numeric entries, inconsistent data types, duplicate records, and poorly formatted column names.
-
 ## Data Cleaning Steps
 1. Data Loading and Initial Exploration
 The dataset was imported into Pandas and examined to understand its structure, dimensions, column names, data types, and general content.
@@ -15,6 +14,7 @@ Each quantity-related column was tested using pd.to_numeric() to identify values
 - 20oo instead of 2000
 - s instead of 5
 - 0.S instead of 0.5
+<img width="1255" height="483" alt="Image" src="https://github.com/user-attachments/assets/6b3a67ee-9b8b-46f9-b572-1ced593a9b82" />
 4. Context-Based Data Correction
 Rather than replacing invalid values blindly, the affected records were inspected alongside their related inventory fields. The surrounding values were used to validate the intended corrections before applying them.
 5. Numeric Data Type Conversion
@@ -45,6 +45,7 @@ The final cleaned dataset contains:
 - 7 columns
 - 0 missing values
 - 0 duplicate records
+<img width="1189" height="477" alt="image" src="https://github.com/user-attachments/assets/9dbfdc37-84cc-462b-81ea-d90653c23601" />
 The resulting dataset is clean, structured, and ready for further inventory analysis, reporting, visualisation, or business intelligence applications.
 ## Tools Used
 - Python
